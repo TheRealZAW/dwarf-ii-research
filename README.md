@@ -104,7 +104,7 @@ DwarfLab and Tinyphoton Ltd do not currently maintain a public security contact,
 
 A good faith public notification of the security issues documented in this repository was made via the official DwarfLab Facebook community group on 26 September 2026. No official response from DwarfLab or Tinyphoton Ltd had been received as of the date of that notification.
 
-A CVE identifier has been reserved for the default-credential vulnerability (CAN-2026-2038410). A full CVE submission will be made to MITRE in December 2026 following the standard 90-day responsible disclosure window.
+A CVE identifier has been reserved for the default-credential vulnerability (CAN-2026-2038410). A full CVE submission will be made to MITRE in early 2027 following more than the standard 90-day responsible disclosure window.
 
 This research serves a public interest function consistent with the principles of responsible disclosure recognised by the UK National Cyber Security Centre (NCSC) and the Information Commissioner's Office (ICO). The vulnerabilities documented here were not exploited against any third party. Publication is in the public interest as it enables purchasers of the Dwarf II to make informed decisions about the security posture of a networked device operating on their home network.
 
